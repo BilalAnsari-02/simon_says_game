@@ -22,4 +22,4 @@ Open [`index.html`] in your browser to play.
 
 ## Credits
 
-Created by
+Created by Bilal
